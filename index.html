@@ -60,7 +60,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap">
-    <link rel="stylesheet" href="/assets/css/site.css?v=7698a4c3cd">
+    <link rel="stylesheet" href="/assets/css/site.css?v=e432bf7ec8">
     <script src="/assets/js/head.js?v=ed7642216d"></script>
     <script src="/assets/js/site.js?v=6d4074c433" defer></script>
     <script src="/assets/js/contact-form.js?v=cb7e500834" defer></script>
@@ -480,7 +480,7 @@
                 </div>
 
                 <!-- Contact form (Formspree; assets/js/contact-form.js). The email stays available below it. -->
-                <div class="max-w-xl w-full mx-auto mt-10 sm:mt-12 text-left reveal stagger-1 lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:self-center lg:justify-self-end lg:mx-0 lg:mt-0">
+                <div class="contact-card rounded-[32px] p-6 sm:p-8 max-w-xl w-full mx-auto mt-10 sm:mt-12 text-left reveal stagger-1 lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:self-center lg:justify-self-end lg:mx-0 lg:mt-0">
                     <form data-contact-form data-fallback-email="contact@x3roe.com"
                           action="https://formspree.io/f/xkjgbyee" method="POST" class="grid gap-5 sm:grid-cols-2">
                         <input type="hidden" name="_subject" value="New message from x3roe.com">
@@ -490,21 +490,21 @@
                             <input id="home-website" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
                         </div>
                         <div>
-                            <label for="home-name" class="block mb-2 text-xs font-bold uppercase tracking-widest text-white/60">Name</label>
-                            <input id="home-name" name="name" type="text" autocomplete="name" maxlength="100" class="block w-full bg-white/5 border border-white/40 rounded-2xl px-4 py-3 text-base text-white placeholder:text-white/40 hover:border-white/60 focus:border-white transition-colors disabled:opacity-50 disabled:cursor-not-allowed">
+                            <label for="home-name" class="block mb-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-white/50">Name</label>
+                            <input id="home-name" name="name" type="text" autocomplete="name" maxlength="100" placeholder="Your name" class="block w-full rounded-2xl px-4 py-3.5 text-base text-white disabled:opacity-50 disabled:cursor-not-allowed">
                         </div>
                         <div>
-                            <label for="home-email" class="block mb-2 text-xs font-bold uppercase tracking-widest text-white/60">Email <span aria-hidden="true">*</span></label>
-                            <input id="home-email" name="email" type="email" autocomplete="email" required maxlength="254" class="block w-full bg-white/5 border border-white/40 rounded-2xl px-4 py-3 text-base text-white placeholder:text-white/40 hover:border-white/60 focus:border-white transition-colors disabled:opacity-50 disabled:cursor-not-allowed">
+                            <label for="home-email" class="block mb-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-white/50">Email <span class="text-white/30" aria-hidden="true">*</span></label>
+                            <input id="home-email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com" class="block w-full rounded-2xl px-4 py-3.5 text-base text-white disabled:opacity-50 disabled:cursor-not-allowed">
                         </div>
                         <div class="sm:col-span-2">
-                            <label for="home-message" class="block mb-2 text-xs font-bold uppercase tracking-widest text-white/60">Message <span aria-hidden="true">*</span></label>
-                            <textarea id="home-message" name="message" rows="5" required maxlength="5000" class="block w-full min-h-[8rem] resize-y bg-white/5 border border-white/40 rounded-2xl px-4 py-3 text-base text-white placeholder:text-white/40 hover:border-white/60 focus:border-white transition-colors disabled:opacity-50 disabled:cursor-not-allowed"></textarea>
+                            <label for="home-message" class="block mb-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-white/50">Message <span class="text-white/30" aria-hidden="true">*</span></label>
+                            <textarea id="home-message" name="message" rows="4" required maxlength="5000" placeholder="Tell me about your project, idea, or inquiry..." class="block w-full min-h-[8rem] rounded-2xl px-4 py-3.5 text-base text-white disabled:opacity-50 disabled:cursor-not-allowed"></textarea>
                         </div>
-                        <button type="submit" data-submit class="sm:col-span-2 sm:justify-self-start px-8 py-4 bg-white text-black text-sm font-bold uppercase tracking-widest rounded-full hover:scale-105 transition-transform disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100">Send message</button>
+                        <button type="submit" data-submit class="sm:col-span-2 sm:justify-self-start mt-1 px-8 py-4 bg-white text-black text-xs font-bold uppercase tracking-[0.18em] rounded-full hover:bg-white/90 hover:scale-[1.02] active:scale-[0.99] transition-all shadow-[0_0_30px_rgba(255,255,255,0.12)] disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100">Send message</button>
                         <p data-form-status role="status" aria-live="polite" tabindex="-1" class="sm:col-span-2 text-sm leading-relaxed"></p>
                     </form>
-                    <p class="mt-5 text-xs leading-relaxed text-white/60">Messages sent with this form are delivered to us by Formspree. See the <a href="/privacy.html#contact-forms" class="text-white underline underline-offset-4 decoration-white/40 hover:decoration-white transition-colors">Privacy Policy</a>.</p>
+                    <p class="mt-5 pt-4 border-t border-white/[0.06] text-xs leading-relaxed text-white/45">Messages sent with this form are delivered to us by Formspree. See the <a href="/privacy.html#contact-forms" class="text-white/80 hover:text-white underline underline-offset-4 decoration-white/30 hover:decoration-white transition-colors">Privacy Policy</a>.</p>
                 </div>
                 <p class="max-w-xl w-full mx-auto mt-6 text-left text-base text-white/60 reveal stagger-2 lg:col-start-1 lg:row-start-2 lg:self-start lg:mx-0 lg:mt-0">Prefer email? <a href="mailto:contact@x3roe.com" class="inline-block py-2.5 text-white underline decoration-white/40 underline-offset-4 hover:decoration-white transition-colors">contact@x3roe.com</a></p>
             </div>

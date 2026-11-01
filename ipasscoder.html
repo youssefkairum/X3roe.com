@@ -57,7 +57,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap">
-    <link rel="stylesheet" href="/assets/css/site.css?v=7698a4c3cd">
+    <link rel="stylesheet" href="/assets/css/site.css?v=e432bf7ec8">
     <script src="/assets/js/head.js?v=ed7642216d"></script>
     <script src="/assets/js/site.js?v=6d4074c433" defer></script>
     <script src="/assets/js/contact-form.js?v=cb7e500834" defer></script>
@@ -287,25 +287,25 @@
 
             <div class="mt-10 max-w-xl mx-auto reveal stagger-1">
                 <form data-contact-form data-fallback-email="support@x3roe.com"
-                      action="https://formspree.io/f/mljdnzkn" method="POST" class="text-left p-6 sm:p-8 border border-white/10 rounded-[32px] bg-white/[0.02] space-y-5">
+                      action="https://formspree.io/f/mljdnzkn" method="POST" class="contact-card text-left p-6 sm:p-8 rounded-[32px] space-y-5">
                     <input type="hidden" name="_subject" value="iPasscoder support request (x3roe.com)">
                     <input type="hidden" name="app" value="iPasscoder">
                     <div class="hp-field" aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden">
                         <label for="ipc-website">Leave this field empty</label>
                         <input id="ipc-website" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
                     </div>
-                    <p class="text-xs text-white/60" aria-hidden="true">Fields marked * are required.</p>
+                    <p class="text-xs text-white/45" aria-hidden="true">Fields marked * are required.</p>
                     <div>
-                        <label for="ipc-name" class="block mb-2 text-xs font-bold uppercase tracking-widest text-white/60">Name</label>
-                        <input id="ipc-name" name="name" type="text" autocomplete="name" maxlength="100" class="block w-full min-h-[48px] bg-white/5 border border-white/40 rounded-2xl px-4 py-3 text-base text-white placeholder:text-white/40 hover:border-white/60 focus:border-white transition-colors disabled:opacity-50 disabled:cursor-not-allowed">
+                        <label for="ipc-name" class="block mb-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-white/50">Name</label>
+                        <input id="ipc-name" name="name" type="text" autocomplete="name" maxlength="100" placeholder="Your name" class="block w-full min-h-[48px] rounded-2xl px-4 py-3.5 text-base text-white disabled:opacity-50 disabled:cursor-not-allowed">
                     </div>
                     <div>
-                        <label for="ipc-email" class="block mb-2 text-xs font-bold uppercase tracking-widest text-white/60">Email <span aria-hidden="true">*</span></label>
-                        <input id="ipc-email" name="email" type="email" autocomplete="email" required maxlength="254" class="block w-full min-h-[48px] bg-white/5 border border-white/40 rounded-2xl px-4 py-3 text-base text-white placeholder:text-white/40 hover:border-white/60 focus:border-white transition-colors disabled:opacity-50 disabled:cursor-not-allowed">
+                        <label for="ipc-email" class="block mb-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-white/50">Email <span class="text-white/30" aria-hidden="true">*</span></label>
+                        <input id="ipc-email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com" class="block w-full min-h-[48px] rounded-2xl px-4 py-3.5 text-base text-white disabled:opacity-50 disabled:cursor-not-allowed">
                     </div>
                     <div>
-                        <label for="ipc-message" class="block mb-2 text-xs font-bold uppercase tracking-widest text-white/60">Message <span aria-hidden="true">*</span></label>
-                        <textarea id="ipc-message" name="message" rows="5" required maxlength="5000" class="block w-full min-h-[8rem] bg-white/5 border border-white/40 rounded-2xl px-4 py-3 text-base text-white placeholder:text-white/40 hover:border-white/60 focus:border-white transition-colors resize-y disabled:opacity-50 disabled:cursor-not-allowed"></textarea>
+                        <label for="ipc-message" class="block mb-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-white/50">Message <span class="text-white/30" aria-hidden="true">*</span></label>
+                        <textarea id="ipc-message" name="message" rows="5" required maxlength="5000" placeholder="How can we help with iPasscoder?" class="block w-full min-h-[8rem] rounded-2xl px-4 py-3.5 text-base text-white disabled:opacity-50 disabled:cursor-not-allowed"></textarea>
                     </div>
                     <button type="submit" data-submit class="inline-flex items-center justify-center w-full sm:w-auto min-h-[48px] px-8 py-4 bg-white text-black text-sm font-bold uppercase tracking-widest rounded-full hover:scale-105 transition-transform disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100">Send message</button>
                     <p data-form-status role="status" aria-live="polite" tabindex="-1" class="text-sm leading-relaxed break-words"></p>
