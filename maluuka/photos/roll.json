@@ -1,0 +1,13 @@
+{
+  "photos": [
+    { "file": "her.jpg", "caption": "Maluuka", "note": "The one the tulips are for." },
+    { "file": "sunset.jpg", "caption": "golden hour", "note": "Pressed from the evening roll." },
+    { "file": "night.jpg", "caption": "after dark", "note": "A quiet frame from the night." },
+    { "file": "flowers.jpg", "caption": "flowers", "note": "Kept with the bouquet." },
+    { "file": "dark.jpg", "caption": "close", "note": "One of the two of you." },
+    { "file": "glasses.jpg", "caption": "night out", "note": "Held in the ribbon." },
+    { "file": "together.jpg", "caption": "outside", "note": "Pressed into the paper." },
+    { "file": "us.jpg", "caption": "cocoa", "note": "A warm one from the roll." },
+    { "file": "store.jpg", "caption": "together", "note": "Another of us." }
+  ]
+}

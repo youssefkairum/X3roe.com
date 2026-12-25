@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#080506" />
+    <meta name="description" content="A paper tulip bouquet, written in code, for Maluuka." />
+    <title>For Maluuka</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="./assets/index-DFGXCq9y.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Jz6o3vfw.css">
+  </head>
+  <body>
+    <div id="loading" class="loading">Gathering the tulips</div>
+    <canvas id="bouquet" aria-hidden="true"></canvas>
+    <div class="veil" aria-hidden="true"></div>
+
+    <div class="keepsakes" id="keepsakes">
+      <p class="keepsake-hint">Tap a print. Slide down for the roll.</p>
+      <button type="button" class="print print-her" data-print="her" aria-label="Open the photo of Maluuka">
+        <span class="print-photo">
+          <img src="./photos/her.jpg" alt="" />
+          <span class="print-fallback"><span>tulip{}</span>her photo</span>
+        </span>
+        <span class="print-caption">Maluuka</span>
+      </button>
+      <button type="button" class="print print-us" data-print="us" aria-label="Open our photo">
+        <span class="print-photo">
+          <img src="./photos/us.jpg" alt="" />
+          <span class="print-fallback"><span>ribbon[]</span>our photo</span>
+        </span>
+        <span class="print-caption">us</span>
+      </button>
+      <button type="button" class="print print-together" data-print="together" aria-label="Open another photo of us">
+        <span class="print-photo">
+          <img src="./photos/together.jpg" alt="" />
+          <span class="print-fallback"><span>paper[]=</span>another of us</span>
+        </span>
+        <span class="print-caption">still us</span>
+      </button>
+    </div>
+
+    <dialog class="viewer" id="viewer" aria-labelledby="viewer-caption">
+      <button type="button" class="ghost viewer-close" id="viewer-close">Put it back</button>
+      <figure>
+        <div class="viewer-photo">
+          <img id="viewer-image" alt="" />
+          <span class="viewer-fallback" id="viewer-fallback">her photo</span>
+        </div>
+        <figcaption>
+          <strong id="viewer-caption">Maluuka</strong>
+          <span id="viewer-note">The one the tulips are for.</span>
+        </figcaption>
+      </figure>
+    </dialog>
+
+    <header class="topbar">
+      <span class="mark">X3roe</span>
+      <div class="top-actions">
+        <button type="button" class="chip" id="music-toggle" aria-pressed="false" aria-label="Play the music">Music</button>
+        <button type="button" class="chip" id="replay" aria-label="Replay the bloom">
+          <span class="chip-full">Replay bloom</span>
+          <span class="chip-short">Replay</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="shell">
+      <section class="panel" data-step="0">
+        <p class="kicker">A bouquet that never fades</p>
+        <h1>For Maluuka.</h1>
+        <p class="lede">Twelve paper tulips, written in code, opening just for you.</p>
+        <div class="actions">
+          <button type="button" class="primary" id="open-letter">Read the letter</button>
+          <button type="button" class="ghost" id="roll-cue">The roll</button>
+        </div>
+      </section>
+
+      <section class="panel hidden" data-step="1" aria-labelledby="letter-title">
+        <div class="progress" role="group" aria-label="Letter steps">
+          <button type="button" class="dot" data-goto="1" aria-label="Step 1" aria-current="step"></button>
+          <button type="button" class="dot" data-goto="2" aria-label="Step 2"></button>
+          <button type="button" class="dot" data-goto="3" aria-label="Step 3"></button>
+          <button type="button" class="dot" data-goto="4" aria-label="Step 4"></button>
+        </div>
+        <p class="kicker">Step 01 / 04</p>
+        <h2 id="letter-title">Hey, my future wifey.</h2>
+        <p>I wanted to hide something special inside my website that belongs only to you.</p>
+        <p>People usually build websites for apps, games, or portfolios. Having you in my life is worth celebrating more than any project.</p>
+        <div class="actions">
+          <button type="button" class="primary" data-next>Keep reading</button>
+        </div>
+      </section>
+
+      <section class="panel hidden" data-step="2" aria-labelledby="promise-title">
+        <div class="progress" role="group" aria-label="Letter steps">
+          <button type="button" class="dot" data-goto="1" aria-label="Step 1"></button>
+          <button type="button" class="dot" data-goto="2" aria-label="Step 2" aria-current="step"></button>
+          <button type="button" class="dot" data-goto="3" aria-label="Step 3"></button>
+          <button type="button" class="dot" data-goto="4" aria-label="Step 4"></button>
+        </div>
+        <p class="kicker">Step 02 / 04</p>
+        <h2 id="promise-title">Always in your corner.</h2>
+        <p>Thank you for being my constant safe space, for every laugh that made my stomach hurt, and for always showing up with the purest, warmest heart.</p>
+        <p>Whenever you doubt yourself or have a heavy day, come back here and remember: <strong>you are deeply loved, you matter more than words can say, and you will always have me by your side.</strong></p>
+        <p>Forever yours, Youssef.</p>
+        <div class="actions">
+          <button type="button" class="ghost" data-prev>Back</button>
+          <button type="button" class="primary" data-next>Why I chose you</button>
+        </div>
+      </section>
+
+      <section class="panel hidden" data-step="3" aria-labelledby="reasons-title">
+        <div class="progress" role="group" aria-label="Letter steps">
+          <button type="button" class="dot" data-goto="1" aria-label="Step 1"></button>
+          <button type="button" class="dot" data-goto="2" aria-label="Step 2"></button>
+          <button type="button" class="dot" data-goto="3" aria-label="Step 3" aria-current="step"></button>
+          <button type="button" class="dot" data-goto="4" aria-label="Step 4"></button>
+        </div>
+        <p class="kicker" id="reason-kicker">Step 03 / 04 · Reason 01</p>
+        <h2 id="reasons-title">Reasons I chose you</h2>
+        <div class="reasons" role="tablist" aria-label="Reasons">
+          <button type="button" role="tab" data-reason="0" aria-selected="true">01</button>
+          <button type="button" role="tab" data-reason="1" aria-selected="false">02</button>
+          <button type="button" role="tab" data-reason="2" aria-selected="false">03</button>
+          <button type="button" role="tab" data-reason="3" aria-selected="false">04</button>
+        </div>
+        <div data-reason-panel="0">
+          <figure class="reason-print" data-reason-print="0">
+            <img src="./photos/her.jpg" alt="Maluuka" />
+            <span class="print-fallback"><span>tulip{}</span>her photo</span>
+            <figcaption>Maluuka</figcaption>
+          </figure>
+          <p><strong>My peace and safe space.</strong> Through every high and low, you make everything feel okay just by being there.</p>
+          <p class="note">Certified best future wifey, listener, and safe place.</p>
+        </div>
+        <div data-reason-panel="1" hidden>
+          <figure class="reason-print" data-reason-print="1">
+            <img src="./photos/us.jpg" alt="The two of us" />
+            <span class="print-fallback"><span>ribbon[]</span>our photo</span>
+            <figcaption>us</figcaption>
+          </figure>
+          <p><strong>Pure sunshine and laughs.</strong> Nobody makes me smile the way you do. Every conversation becomes my favorite memory.</p>
+          <p class="note">Every day is brighter with you around.</p>
+        </div>
+        <div data-reason-panel="2" hidden>
+          <figure class="reason-print" data-reason-print="2">
+            <img src="./photos/together.jpg" alt="Us together" />
+            <span class="print-fallback"><span>paper[]=</span>another of us</span>
+            <figcaption>still us</figcaption>
+          </figure>
+          <p><strong>A heart of pure gold.</strong> Your kindness, loyalty, and the way you care is the rarest thing in my world.</p>
+          <p class="note">Protect that smile at all costs.</p>
+        </div>
+        <div data-reason-panel="3" hidden>
+          <figure class="reason-print" data-reason-print="3">
+            <img src="./photos/flowers.jpg" alt="Maluuka with flowers" />
+            <span class="print-fallback"><span>tulip{}</span>her photo</span>
+            <figcaption>Maluuka</figcaption>
+          </figure>
+          <p><strong>My person in every universe.</strong> If I had to choose again in every lifetime, I would still pick you.</p>
+          <p class="note">Locked in forever. No cancellations.</p>
+        </div>
+        <div class="actions">
+          <button type="button" class="ghost" data-prev>Back</button>
+          <button type="button" class="primary" id="reason-next">Next reason</button>
+        </div>
+      </section>
+
+      <section class="panel hidden" data-step="4" aria-labelledby="hug-title">
+        <div class="progress" role="group" aria-label="Letter steps">
+          <button type="button" class="dot" data-goto="1" aria-label="Step 1"></button>
+          <button type="button" class="dot" data-goto="2" aria-label="Step 2"></button>
+          <button type="button" class="dot" data-goto="3" aria-label="Step 3"></button>
+          <button type="button" class="dot" data-goto="4" aria-label="Step 4" aria-current="step"></button>
+        </div>
+        <p class="kicker">Step 04 / 04</p>
+        <h2 id="hug-title">A virtual hug.</h2>
+        <p>Tap as many times as you want. The tulips will keep opening, and so will this reminder.</p>
+        <div class="actions">
+          <button type="button" class="primary" id="hug">Send a hug</button>
+        </div>
+        <p class="status" id="hug-status" role="status" aria-live="polite">Love meter: endless.</p>
+        <div class="actions">
+          <button type="button" class="ghost" data-prev>Back</button>
+          <button type="button" class="ghost" id="again">Read it again</button>
+        </div>
+      </section>
+
+      <p class="footer-note">Made for Maluuka · tulip{}bloom()</p>
+    </div>
+
+    <section class="roll" id="roll" aria-labelledby="roll-title">
+      <div class="roll-inner">
+        <p class="kicker">Slide down</p>
+        <h2 id="roll-title">The roll</h2>
+        <p class="roll-lede">An analog camera, and the prints pressed from it. Tap the shutter, then pick up any picture.</p>
+
+        <div class="roll-stage">
+          <div class="camera">
+            <div class="camera-top">
+              <span class="camera-dial"></span>
+              <span class="camera-window"></span>
+              <button type="button" class="shutter" id="shutter" aria-label="Develop the next print"></button>
+            </div>
+            <div class="camera-body">
+              <div class="lens">
+                <span class="lens-glass"></span>
+              </div>
+              <div class="camera-meta">
+                <span>MALUUKA</span>
+                <span id="frame-count">01 / 09</span>
+              </div>
+            </div>
+            <div class="camera-slot" aria-hidden="true"></div>
+          </div>
+
+          <div class="developing" id="developing" aria-live="polite">
+            <p class="tray-slot">The next print lands here.</p>
+          </div>
+        </div>
+        <p class="roll-status" id="roll-status">Tap the shutter. The next print comes out of the camera.</p>
+
+        <div class="print-table" id="print-table"></div>
+
+        <button type="button" class="ghost" id="roll-back">Back to the tulips</button>
+
+        <footer class="closing">
+          <p>Maluuka, every picture on this roll is a day I would choose again. The tulips will keep opening, the song will keep playing, and I will keep loving you for as long as there is a forever.</p>
+          <p class="closing-sign">Love you, Joe</p>
+        </footer>
+      </div>
+    </section>
+
+  </body>
+</html>
