@@ -11,8 +11,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-CPKBkg32.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D2j_LUzy.css">
+    <script type="module" crossorigin src="./assets/index-CAl6dJeo.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BReo9pmH.css">
   </head>
   <body>
     <div id="loading" class="loading">Gathering the tulips</div>
@@ -77,6 +77,7 @@
         <div class="actions">
           <button type="button" class="primary" id="open-letter">Read the letter</button>
           <button type="button" class="ghost" id="roll-cue">The roll</button>
+          <button type="button" class="ghost" data-jar-cue>The jar</button>
         </div>
       </section>
 
@@ -227,12 +228,56 @@
 
         <div class="print-table" id="print-table"></div>
 
-        <button type="button" class="ghost" id="roll-back">Back to the tulips</button>
+        <div class="actions">
+          <button type="button" class="primary" data-jar-cue>Down to the jar</button>
+          <button type="button" class="ghost" id="roll-back">Back to the tulips</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="jar" id="jar" aria-labelledby="jar-title">
+      <div class="jar-inner">
+        <div class="jar-stage">
+          <div class="jar-head">
+            <p class="kicker">100 reasons I love you</p>
+            <h2 id="jar-title">The jar</h2>
+            <p class="jar-lede">These roses grow from every reason I love you. Each grain of soil holds one. Tap a grain to dig it up.</p>
+          </div>
+
+          <div class="jar-art">
+            <canvas id="jar-canvas" role="img" aria-label="A glass jar of red roses growing from soil made of 100 grains, one for each reason"></canvas>
+          </div>
+
+          <div class="jar-side">
+            <div class="grain-card" id="grain-card" aria-live="polite">
+              <p class="grain-number" id="grain-number">Waiting in the soil</p>
+              <p class="grain-text" id="grain-text">Tap any grain of soil in the jar.</p>
+            </div>
+
+            <div class="actions jar-actions">
+              <button type="button" class="primary" id="grain-next">Dig up a reason</button>
+              <button type="button" class="ghost" id="grain-list-toggle" aria-expanded="false" aria-controls="grain-list">Found so far</button>
+            </div>
+
+            <div class="grain-progress">
+              <div class="grain-bar" aria-hidden="true"><span id="grain-fill"></span></div>
+              <p id="grain-count">0 of 100 found</p>
+            </div>
+
+            <div class="grain-list" id="grain-list" hidden>
+              <p class="grain-empty" id="grain-empty">Nothing dug up yet. Your first reason will be kept here.</p>
+              <ol id="grain-items"></ol>
+              <button type="button" class="ghost" id="grain-reset" hidden>Bury them all again</button>
+            </div>
+          </div>
+        </div>
 
         <footer class="closing">
           <p>Maluuka, every picture on this roll is a day I would choose again. The tulips will keep opening, the song will keep playing, and I will keep loving you for as long as there is a forever.</p>
           <p class="closing-sign">Love you, Joe</p>
         </footer>
+
+        <button type="button" class="ghost jar-back" id="jar-back">Back to the tulips</button>
       </div>
     </section>
 
